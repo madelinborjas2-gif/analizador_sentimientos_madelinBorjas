@@ -4,8 +4,10 @@
 **Asignatura:** Computación en la Nube — Universidad Tecnológica de Honduras (UTH)
 
 ## Descripción del Servicio
-Aplicación web desarrollada en Streamlit que analiza reseñas o comentarios de clientes y los clasifica en **Positivo**, **Neutral** o **Negativo** junto con el porcentaje de confianza del modelo, usando un pipeline de `TfidfVectorizer` y `LogisticRegression` entrenado en Google Colab.
+Aplicación web desarrollada en Streamlit que analiza reseñas o comentarios de clientes y los clasifica en **Positivo**, **Neutral** o **Negativo** junto con el porcentaje de confianza del modelo, utilizando un pipeline de `TfidfVectorizer` y `LogisticRegression` entrenado en Google Colab.
 
+* **Idioma del modelo:** Se seleccionó el dataset *Amazon Fine Food Reviews* por ser el que mejor resultado ofreció en las pruebas, y su contenido está en **inglés**. Por ello, para que el modelo prediga con mayor precisión, las reseñas ingresadas deben escribirse en **inglés**.
+  
 ## Enlaces del Proyecto
 * **Dataset en Kaggle:** Amazon Fine Food Reviews - (https://www.kaggle.com/datasets/snap/amazon-fine-food-reviews)
 * **Notebook en Google Colab:** (https://colab.research.google.com/drive/1qG-Lf9aAQDGa0TmHWiNGc6AHGWKBt50f#scrollTo=FxtWrP1JZSb4)
