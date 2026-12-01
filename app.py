@@ -8,8 +8,7 @@ st.set_page_config(
     page_title="Análisis de Sentimientos (NLP)", layout="centered"
 )
 st.title(
-    "Análisis de sentimientos (NLP) - Madelin Borjas - UTH - Computación en"
-    " la nube"
+    "Análisis de sentimientos - Madelin Borjas - UTH - Computación en la nube"
 )
 
 
@@ -35,8 +34,7 @@ def cargar_modelo():
 modelo = cargar_modelo()
 
 st.caption(
-    "Clasificador de reseñas en Positivo, Neutral o Negativo (TF-IDF +"
-    " Regresión Logística)"
+    "Clasificador de reseñas en Positivo"
 )
 
 resena = st.text_area(
