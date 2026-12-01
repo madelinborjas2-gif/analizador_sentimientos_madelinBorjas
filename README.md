@@ -1,7 +1,7 @@
 # Servicio Web de Análisis de Sentimientos (NLP)
 
 **Estudiante:** Madelin Yorleny Borjas Zuniga  
-**Asignatura:** Computación en la Nube — Universidad Tecnológica de Honduras (UTH)
+**Asignatura:** Computación en la Nube - Universidad Tecnológica de Honduras (UTH)
 
 ## Descripción del Servicio
 Aplicación web desarrollada en Streamlit que analiza reseñas o comentarios de clientes y los clasifica en **Positivo**, **Neutral** o **Negativo** junto con el porcentaje de confianza del modelo, utilizando un pipeline de `TfidfVectorizer` y `LogisticRegression` entrenado en Google Colab.
