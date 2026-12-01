@@ -33,9 +33,6 @@ def cargar_modelo():
 
 modelo = cargar_modelo()
 
-st.caption(
-    "Clasificador de reseñas en Positivo"
-)
 st.info(
     "Nota: El modelo fue entrenado con reseñas en inglés, por lo que se recomienda escribir el texto en inglés para mejores resultados."
 )
