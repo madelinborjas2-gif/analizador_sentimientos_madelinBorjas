@@ -10,7 +10,7 @@ Aplicación web desarrollada en Streamlit que analiza reseñas o comentarios de 
   
 ## Enlaces del Proyecto
 * **Dataset en Kaggle:** Amazon Fine Food Reviews - (https://www.kaggle.com/datasets/snap/amazon-fine-food-reviews)
-* **Notebook en Google Colab:** (https://colab.research.google.com/drive/1qG-Lf9aAQDGa0TmHWiNGc6AHGWKBt50f#scrollTo=FxtWrP1JZSb4)
+* **Notebook en Google Colab:** (https://colab.research.google.com/drive/1qG-Lf9aAQDGa0TmHWiNGc6AHGWKBt50f#scrollTo=c9TWsu1YiVEn)
 * **Aplicación en Streamlit:** (https://2j2z9hvnwmtrf7vsx4eh8d.streamlit.app/)
 
 ## Métricas y Evidencias
