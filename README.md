@@ -13,5 +13,10 @@ Aplicación web desarrollada en Streamlit que analiza reseñas o comentarios de 
 
 ## Métricas y Evidencias
 * **Exactitud (Accuracy) en prueba:** `0.7157` (71.57%) sobre una muestra balanceada de 15,000 reseñas (5,000 por clase).
-* **Captura de evaluación en Colab:** !Metricas en colab -- (metricas_colab.png)
-* **Captura de la app en Streamlit:** !App en streamlit -- (app>_streamlit.png)
+* **Captura de evaluación en Colab:**
+
+![Metricas en colab](metricas_colab.png)
+
+* **Captura de la app en Streamlit:**
+
+![App en streamlit](app_streamlit.png)
