@@ -21,4 +21,4 @@ Aplicación web desarrollada en Streamlit que analiza reseñas o comentarios de 
 
 * **Captura de la app en Streamlit:**
 
-![App en streamlit](app_streamlit(1))
+![App en streamlit](app_streamlit(1).png)
